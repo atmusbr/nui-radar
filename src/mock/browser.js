@@ -68,7 +68,10 @@ if (import.meta.env.DEV && isBrowser()) {
     let body = {};
     try {
       if (config.data) {
-        body = typeof config.data === "string" ? JSON.parse(config.data) : config.data;
+        body =
+          typeof config.data === "string"
+            ? JSON.parse(config.data)
+            : config.data;
       }
     } catch {
       /* corpo não-JSON, ignora */
@@ -105,7 +108,8 @@ if (import.meta.env.DEV && isBrowser()) {
   else document.addEventListener("DOMContentLoaded", applyAssets);
 
   // 4) Helpers para testar pelo console do navegador (window.nui).
-  const send = (Action, Payload) => window.postMessage({ Action, Payload }, "*");
+  const send = (Action, Payload) =>
+    window.postMessage({ Action, Payload }, "*");
 
   window.nui = {
     send,
