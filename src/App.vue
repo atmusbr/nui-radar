@@ -48,7 +48,7 @@ onMounted(() => {
             class="grid grid-cols-7 gap-2"
           >
             <div
-              class="row-span-2 col-span-3 rounded flex items-center justify-center bg-[url('./images/plate.webp')] bg-center bg-[length:100%_100%]"
+              class="row-span-2 col-span-3 rounded flex items-center justify-center bg-[url('/images/plate.webp')] bg-center bg-[length:100%_100%]"
             >
               <p class="text-[#2c337b] mt-3 font-dealer text-xl font-bold">
                 {{ front.plate }}
@@ -85,7 +85,7 @@ onMounted(() => {
             class="grid grid-cols-7 gap-2"
           >
             <div
-              class="row-span-2 col-span-3 rounded flex items-center justify-center bg-[url('./images/plate.webp')] bg-center bg-[length:100%_100%]"
+              class="row-span-2 col-span-3 rounded flex items-center justify-center bg-[url('/images/plate.webp')] bg-center bg-[length:100%_100%]"
             >
               <p class="text-[#2c337b] mt-3 font-dealer text-xl font-bold">
                 {{ back.plate }}

@@ -7,14 +7,14 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(fonts/DealerRegular.eot);
+  src: url(/fonts/DealerRegular.eot);
   src:
     local("Dealer"),
     local("DealerRegular"),
-    url(fonts/DealerRegular.eot?#iefix) format("embedded-opentype"),
-    url(fonts/DealerRegular.woff2) format("woff2"),
-    url(fonts/DealerRegular.woff) format("woff"),
-    url(fonts/DealerRegular.ttf) format("truetype");
+    url(/fonts/DealerRegular.eot?#iefix) format("embedded-opentype"),
+    url(/fonts/DealerRegular.woff2) format("woff2"),
+    url(/fonts/DealerRegular.woff) format("woff"),
+    url(/fonts/DealerRegular.ttf) format("truetype");
 }
 
 :root {
